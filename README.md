@@ -1,92 +1,134 @@
-<br clear="both">
+<h1 align="center">MASTHAN JAVID VALI SHAIK — Flutter Developer</h1>
 
-<h2 align="left">Hi there, I'm Masthan Javid Vali Shaik! 👋</h2>
+<!-- <p align="center">
+  <img src="./image.png" height="140" width="140" style="border-radius:8px;" />
+</p> -->
 
-###
+---
 
-<br clear="both">
-<div style="margin:auto; display:flex; flex-direction:column; justify-content:center; align-items:center">
-<img align="center" height="150" width="150" src="./image.png" alt="javid4962" style="border-radius:5%"/>
-<br />
-I am a highly motivated and detail-oriented Computer Science graduate with strong expertise in web development, programming, and problem-solving. With hands-on experience in developing dynamic and responsive websites using technologies like HTML, CSS, JavaScript, React, and WordPress, I have successfully delivered projects that enhanced user experience and optimized site performance. <br /><br/>
-My ability to quickly learn new technologies, combined with my skills in Python, C, and databases like MySQL and MongoDB, allows me to work on both front-end and back-end development. I have also gained practical experience in Salesforce development, process automation, and secure e-commerce site creation. Eager to contribute to team success through my technical skills, collaboration, and innovative mindset, I am looking for opportunities to grow and take on new challenges in a dynamic environment.
-</div>
+## About Me
 
-###
+I am a Flutter Developer passionate about building high-performance, visually appealing, and scalable mobile applications.  
+With expertise in Flutter, Dart, Firebase, UI/UX design, animations, and REST API integration, I focus on writing clean, maintainable, and production-ready code.
 
-<br clear="both">
+---
 
-<div align="center">
- 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=javid4962&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=12&theme=radical&hide_border=false" height="200" alt="languages graph" width="100%" />
-  <img src="https://streak-stats.demolab.com?user=javid4962&locale=en&mode=daily&theme=radical&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=javid4962&theme=redical" height="150" alt="activity-graph graph"  />
-</div>
+## Skills Overview
 
-###
+### Flutter & Mobile Development  
+- Cross-platform development (Android/iOS)  
+- Material 3, custom themes, responsive UI  
+- Advanced animations (implicit/explicit, Tween, Rive, Lottie)  
+- Navigation, GoRouter, route management
 
-<br clear="both">
+### State Management  
+- Provider  
+- Riverpod  
+- GetX  
+- MVC / MVVM / Clean Architecture
 
+### Backend & Integrations  
+- Firebase Authentication  
+- Firestore, Cloud Storage  
+- REST API integration  
+- Supabase image upload  
+- Local DB: Hive, SharedPreferences
 
+### Additional Skills  
+- HTML, CSS, JavaScript  
+- React JS  
+- Git & GitHub  
+- MongoDB, MySQL  
+- Strong debugging and problem-solving
 
-<div align="center">
-  <a href="https://www.instagram.com/_javid_4962/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="shaikmasthanjavidvali@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/masthan-javid-vali-shaik-3a15ba248/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.hackerrank.com/profile/javid_4962" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=HackerRank&logo=hackerrank&label=&color=2EC866&logoColor=black&labelColor=&style=for-the-badge" height="35" alt="hackerrank logo"  />
-  </a>
-  <a href="https://www.javid4962.netlify.app" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=youtube&label=&color=EEC866&logoColor=black&labelColor=&style=for-the-badge" height="35" alt="portfolio logo"  />
-  </a>
-</div>
+---
 
-###
-
-<br clear="both">
+## Tech Stack
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo"  />
 
-  <img width="12" />
- 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40"/>
+
 </div>
 
-###
+---
 
-
-
-###
+## Animated Stats & Insights
 
 <div align="center">
-  <img src="https://profile-counter.glitch.me/javid4962/count.svg?"  />
+
+<!-- Fixed Typing Animation -->
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=800&color=00D1F1&center=true&vCenter=true&width=550&lines=Flutter+Developer;Cross-Platform+App+Developer;Firebase+%7C+REST+APIs+%7C+Animations;Clean+Architecture+Enthusiast" />
+
+<br><br>
+
+<!-- Fixed Activity Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=javid4962&theme=react-dark&hide_border=true" height="250"/>
+
+<br><br>
+
+<!-- Fixed Language Stats -->
+<!-- <img src="https://github-readme-stats.vercel.app/api/top-langs?username=javid4962&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=14400" height="200"/> -->
+
+<!-- Fixed Streak -->
+<!-- <img src="https://streak-stats.demolab.com?user=javid4962&theme=tokyonight&hide_border=true&cache_seconds=14400" height="200"/> -->
+
 </div>
 
-###
+
+---
+
+## Featured Flutter Work
+
+### NutriMate  
+- Firebase Auth + Firestore  
+- Dynamic UI with personalized content  
+- Smooth animations and clean componentization  
+
+### Random Dog API App  
+- REST API integration  
+- Loading + fade-in animations  
+- Simple and clean architecture  
+
+### Animated Login UI  
+- Custom animations with AnimationController  
+- Responsive UI  
+- State managed with Provider  
+
+(Add repository links when ready.)
+
+---
+
+## Connect
+
+<div align="center">
+  <a href="mailto:shaikmasthanjavidvali@gmail.com">
+    <img src="https://img.shields.io/static/v1?message=Gmail&color=red&style=for-the-badge&logo=gmail" height="30"/>
+  </a>
+  <a href="https://www.linkedin.com/in/masthan-javid-vali-shaik-3a15ba248/">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&color=0A66C2&style=for-the-badge&logo=linkedin" height="30"/>
+  </a>
+  <a href="https://www.instagram.com/_javid_4962/">
+    <img src="https://img.shields.io/static/v1?message=Instagram&color=black&style=for-the-badge&logo=instagram" height="30"/>
+  </a>
+  <a href="https://www.hackerrank.com/profile/javid_4962">
+    <img src="https://img.shields.io/static/v1?message=HackerRank&color=2EC866&style=for-the-badge&logo=hackerrank" height="30"/>
+  </a>
+  <a href="https://www.javid4962.netlify.app">
+    <img src="https://img.shields.io/static/v1?message=Portfolio&color=yellow&style=for-the-badge&logo=googlechrome" height="30"/>
+  </a>
+</div>
+
+
+
+---
