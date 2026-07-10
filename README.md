@@ -1,45 +1,52 @@
 <h1 align="center">MASTHAN JAVID VALI SHAIK — Flutter Developer</h1>
 
-<!-- <p align="center">
-  <img src="./image.png" height="140" width="140" style="border-radius:8px;" />
-</p> -->
-
 ---
 
 ## About Me
 
-I am a Flutter Developer passionate about building high-performance, visually appealing, and scalable mobile applications.  
-With expertise in Flutter, Dart, Firebase, UI/UX design, animations, and REST API integration, I focus on writing clean, maintainable, and production-ready code.
+I am a Mobile Application Developer specializing in Flutter and Dart, delivering high-performance, cross-platform applications across Android and iOS. I am experienced in crafting responsive user experiences, integrating real-time data services, and automating release workflows to accelerate delivery. Committed to clean architecture, maintainable code, and measurable product impact, my development environment of choice is Ubuntu, which optimizes my workflow for robust, full-stack mobile development.
+
+---
+
+## Professional Experience
+
+### Datavalley Inc. | Flutter Developer
+*August 2025 - Present | Vijayawada, India*
+* Develop and maintain high-quality cross-platform mobile applications using Flutter and Dart.
+* Collaborate with UI/UX designers and backend engineers to implement responsive, user-friendly interfaces.
+* Integrate RESTful APIs and third-party services to extend application functionality.
+* Optimize application performance for smooth user experience and efficient resource usage.
+* Publish and manage app releases on the Google Play Store and Apple App Store, including version control.
+
+### Pixoplay IT Solutions | Junior Flutter Developer
+*July 2024 - August 2025 | Guntur, India*
+* Developed, maintained, and deployed cross-platform mobile applications, achieving an average app-store rating of 4.5/5.
+* Integrated RESTful APIs and third-party libraries to enable seamless real-time functionality.
+* Automated deployment workflows, reducing release cycle time by 50% and improving release consistency.
+* Enhanced UI/UX across products, increasing in-app engagement and session duration by 25%.
 
 ---
 
 ## Skills Overview
 
-### Flutter & Mobile Development  
-- Cross-platform development (Android/iOS)  
-- Material 3, custom themes, responsive UI  
-- Advanced animations (implicit/explicit, Tween, Rive, Lottie)  
-- Navigation, GoRouter, route management
+### Languages
+* Dart, JavaScript, Java, C
 
-### State Management  
-- Provider  
-- Riverpod  
-- GetX  
-- MVC / MVVM / Clean Architecture
+### Mobile Development & Performance
+* Flutter, Material 3, Responsive UI, Advanced Animations (Tween, Rive, Lottie), GoRouter
+* Memory Optimization, App Size Reduction, Lazy Loading, Efficient State Handling
 
-### Backend & Integrations  
-- Firebase Authentication  
-- Firestore, Cloud Storage  
-- REST API integration  
-- Supabase image upload  
-- Local DB: Hive, SharedPreferences
+### State Management
+* Provider, Riverpod, Bloc, GetX, Clean Architecture (MVC/MVVM)
 
-### Additional Skills  
-- HTML, CSS, JavaScript  
-- React JS  
-- Git & GitHub  
-- MongoDB, MySQL  
-- Strong debugging and problem-solving
+### Backend, APIs & Databases
+* REST APIs, JSON Parsing, JWT & OAuth Authentication
+* Firebase (Auth, Firestore, Cloud Functions), Supabase
+* Hive, SharedPreferences, MongoDB, MySQL
+
+### Testing, Release & Web Tools
+* Widget Tests, Flutter DevTools Profiling, Google Play Console, App Store Workflows, Versioning
+* Git, GitHub, HTML, CSS, React JS
 
 ---
 
@@ -58,6 +65,7 @@ With expertise in Flutter, Dart, Firebase, UI/UX design, animations, and REST AP
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" height="40"/>
 
 </div>
 
@@ -67,45 +75,37 @@ With expertise in Flutter, Dart, Firebase, UI/UX design, animations, and REST AP
 
 <div align="center">
 
-<!-- Fixed Typing Animation -->
  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=800&color=00D1F1&center=true&vCenter=true&width=550&lines=Flutter+Developer;Cross-Platform+App+Developer;Firebase+%7C+REST+APIs+%7C+Animations;Clean+Architecture+Enthusiast" />
-
 <br><br>
-
-<!-- Fixed Activity Graph -->
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=javid4962&theme=react-dark&hide_border=true" height="250"/>
-
-<br><br>
-
-<!-- Fixed Language Stats -->
-<!-- <img src="https://github-readme-stats.vercel.app/api/top-langs?username=javid4962&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=14400" height="200"/> -->
-
-<!-- Fixed Streak -->
-<!-- <img src="https://streak-stats.demolab.com?user=javid4962&theme=tokyonight&hide_border=true&cache_seconds=14400" height="200"/> -->
 
 </div>
 
-
 ---
 
-## Featured Flutter Work
+## Featured Projects
 
-### NutriMate  
-- Firebase Auth + Firestore  
-- Dynamic UI with personalized content  
-- Smooth animations and clean componentization  
+### [CityRacer - TurboDrive](https://github.com/javid4962/CityRacer-TurboDrive)
+* **Tech:** Flutter, Flame Engine
+* Built an interactive racing game using the Flame engine with real-time input handling and dynamic obstacle generation.
+* Implemented collision detection and game-state logic for robust, responsive gameplay.
+* Integrated sound effects and game-over mechanics to strengthen user engagement.
 
-### Random Dog API App  
-- REST API integration  
-- Loading + fade-in animations  
-- Simple and clean architecture  
+### [Pregnancy Tracker Pro](https://github.com/javid4962/Pregnancy-Tracker-Pro)
+* **Tech:** Flutter, Hive
+* Designed and built an app enabling expectant mothers to track milestones, access health tips, and manage reminders.
+* Integrated Hive for secure, real-time local data storage and retrieval.
+* Developed milestone tracking and in-app reminders to help users monitor pregnancy progress.
 
-### Animated Login UI  
-- Custom animations with AnimationController  
-- Responsive UI  
-- State managed with Provider  
+### [Food Donation App](https://github.com/javid4962/food-donation-app)
+* **Tech:** Flutter, Firebase
+* Developed a platform connecting food donors with recipients, featuring Firebase authentication and real-time data sync.
+* Built dynamic, personalized UI with smooth animations and clean component architecture.
 
-(Add repository links when ready.)
+### [UserVault](https://github.com/javid4962/UserVault)
+* **Tech:** Flutter, REST API
+* Built a user data management application integrating REST APIs with state managed through Provider.
+* Implemented loading and fade-in animations for a polished, responsive experience.
 
 ---
 
@@ -128,7 +128,3 @@ With expertise in Flutter, Dart, Firebase, UI/UX design, animations, and REST AP
     <img src="https://img.shields.io/static/v1?message=Portfolio&color=yellow&style=for-the-badge&logo=googlechrome" height="30"/>
   </a>
 </div>
-
-
-
----
